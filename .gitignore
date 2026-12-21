@@ -22,3 +22,7 @@ posts/Ideas
 
 # Claude
 .claude
+
+# Group project solution (answer key, contains the exam trap): local only
+posts/*/_source/
+posts/202612_womenatwork/cache/*.rds
