@@ -9,7 +9,7 @@
 <meta name="author" content="Aurélien Sallin">
 <meta name="dcterms.date" content="2026-12-21">
 <meta name="keywords" content="RStats, Data science, Teaching, Labor economics, Female labor force participation, Claudia Goldin, API">
-<meta name="description" content="First-year economics students at the University of St.&nbsp;Gallen rebuilt Goldin’s U-shaped curve of women’s work with real API data. The U is there, but they needed to look for it: it depends mostly on which countries are in the data…">
+<meta name="description" content="265 students tested Claudia Goldin’s U-shaped curve of women’s work with ILO and World Bank data. The U is there, but it depends on the years and countries.">
 
 <title>Do women work less as countries get richer? – Aurélien Sallin</title>
 <style>
@@ -142,16 +142,12 @@ gtag('config', 'G-W2D6L26NC8', { 'anonymize_ip': true});
 
 
 <meta property="og:title" content="Do women work less as countries get richer? – Aurélien Sallin">
-<meta property="og:description" content="First-year economics students at the University of St.&nbsp;Gallen rebuilt Goldin’s U-shaped curve of women’s work with real API data. The U is there, but they needed to look for it: it depends mostly on which countries are in the data…">
-<meta property="og:image" content="https://aureliensallin.ch/posts/202612_womenatwork/cache/goldin_over_time.png">
+<meta property="og:description" content="265 students tested Claudia Goldin’s U-shaped curve of women’s work with ILO and World Bank data. The U is there, but it depends on the years and countries.">
+<meta property="og:image" content="https://aureliensallin.ch/posts/202612_womenatwork/cache/audimax_blur.jpg">
 <meta property="og:site_name" content="Aurélien Sallin">
-<meta property="og:image:height" content="1980">
-<meta property="og:image:width" content="3300">
 <meta name="twitter:title" content="Do women work less as countries get richer? – Aurélien Sallin">
-<meta name="twitter:description" content="First-year economics students at the University of St.&nbsp;Gallen rebuilt Goldin’s U-shaped curve of women’s work with real API data. The U is there, but they needed to look for it: it depends mostly on which countries are in the data…">
-<meta name="twitter:image" content="https://aureliensallin.ch/posts/202612_womenatwork/cache/goldin_over_time.png">
-<meta name="twitter:image-height" content="1980">
-<meta name="twitter:image-width" content="3300">
+<meta name="twitter:description" content="265 students tested Claudia Goldin’s U-shaped curve of women’s work with ILO and World Bank data. The U is there, but it depends on the years and countries.">
+<meta name="twitter:image" content="https://aureliensallin.ch/posts/202612_womenatwork/cache/audimax_blur.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -214,7 +210,7 @@ gtag('config', 'G-W2D6L26NC8', { 'anonymize_ip': true});
             <p class="subtitle lead">265 students test Claudia Goldin’s U-shape with ILO and World Bank data</p>
                   <div>
         <div class="description">
-          First-year economics students at the University of St.&nbsp;Gallen rebuilt Goldin’s U-shaped curve of women’s work with real API data. The U is there, but they needed to look for it: it depends mostly on which countries are in the data…
+          265 students tested Claudia Goldin’s U-shaped curve of women’s work with ILO and World Bank data. The U is there, but it depends on the years and countries.
         </div>
       </div>
                 </div>
@@ -274,26 +270,10 @@ img.responsive {
 }
 
 </style>
-<p>The question of <strong>women’s participation in the workforce</strong> has been widely discussed in Economics. In the 1990s, Nobel Prize laureate Claudia Goldin studied <strong>women’s labor force participation as a function of economic development</strong>. Drawing on more than 200 years of US data, Goldin showed that female labor market participation actually follows a <strong>U-shaped curve</strong>, which she explained theoretically and documented empirically, both across countries and in the economic history of the United States <span class="citation" data-cites="goldin1995u goldin2006quiet">(<a href="#ref-goldin1995u" role="doc-biblioref">Goldin 1995</a>, <a href="#ref-goldin2006quiet" role="doc-biblioref">2006</a>)</span>.</p>
-<p>In other words, the question was:</p>
-<p><span style="font-size: 3em; display: block; text-align: center;">⁉️: 👩 ↘️↗️ 💼</span></p>
-<p>In this project, we revisit Goldin’s 1995 idea using the full data pipeline from data retrieval to data cleaning to visualization. We ask whether <strong>women work less as countries get richer, and more again once they are rich</strong>. Using female labor force participation from the ILO, GDP per capita from the World Bank, 1950 to 2025, we find that the U is there, but its shape depends heavily on <strong>which countries are in the data</strong>.</p>
-<p><strong>TL;DR</strong>: the U-shape depends on which years and which countries we use.</p>
-<p><br></p>
-<section id="teaching-young-economists-to-work-with-data" class="level2">
-<h2 class="anchored" data-anchor-id="teaching-young-economists-to-work-with-data">Teaching young economists to work with data</h2>
-<p>In my course <a href="https://aureliensallin.ch/BEcon_3230_Datahandling_ImportCleaningandVisualization/">“Data Handling”</a> at the University of St.&nbsp;Gallen, students in BA Economics learn their first steps in handling data. These steps are usually not covered in economics programs, where the focus lies mostly on statistics and econometrics. However, applied work starts earlier: finding relevant data, importing it, cleaning it, merging it, and summarizing it. This is represented by the <strong>data pipeline workflow</strong>, which forms the backbone of the course.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="cache/data_science_pipeline.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="The Data Pipeline"></p>
-</figure>
-</div>
-<p>Last year, <a href="../../posts/202601_health/blog.html">the question was health expenditure and health outcomes</a>. This year, <strong>265 students</strong> worked on one of the most famous graphs in labor economics in groups of five.</p>
-<p><br></p>
-</section>
-<section id="goldins-u-a-30-year-old-graph-worth-testing-again" class="level2">
-<h2 class="anchored" data-anchor-id="goldins-u-a-30-year-old-graph-worth-testing-again">Goldin’s U: a 30-year-old graph worth testing again</h2>
-<p>In 1995, Claudia Goldin showed a <strong>U-shaped relationship</strong> between economic development and women’s participation in the labor market <span class="citation" data-cites="goldin1995u">(<a href="#ref-goldin1995u" role="doc-biblioref">Goldin 1995</a>)</span>. In poor, agrarian economies, many women work, often on the family farm. As countries industrialize, work moves to factories, and women’s participation falls. Once education spreads and the service sector grows, women return to the labor market in large numbers. Her famous <strong>U-shaped curve</strong>:</p>
+<p>This year, <strong>265 students</strong> in my Data Handling course worked on <strong>one of the most famous graphs in labor economics</strong> in groups of five. The story in the graph goes like this:</p>
+<p><span style="font-size: 3em; display: block; text-align: center;">👩 ↘️↗️ 💼</span></p>
+<p>… which is the famous <strong>U-shaped curve of female labor market participation</strong>. The question of women’s participation in the workforce has been widely discussed in economics. In the 1990s, Nobel Prize laureate <strong>Claudia Goldin</strong> studied <strong>women’s labor force participation as a function of economic development</strong>. She explained this curve theoretically and documented it empirically, both across countries and in the economic history of the USA <span class="citation" data-cites="goldin1995u goldin2006quiet">(<a href="#ref-goldin1995u" role="doc-biblioref">Goldin 1995</a>, <a href="#ref-goldin2006quiet" role="doc-biblioref">2006</a>)</span>.</p>
+<p>The idea is that, in poor, agrarian economies, many women work, often on the family farm. As countries industrialize, work moves to factories, and women’s participation falls. Once education spreads and the service sector grows, women return to the labor market in large numbers. Here is her original graph:</p>
 <div id="fig-ucurve" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Scatter plot from Goldin (1995) of female labor force participation against log GDP per capita in 1985, with a U-shaped quadratic fit">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ucurve-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -304,16 +284,22 @@ Figure&nbsp;1: Labor force participation of women aged 45 to 59 (c.&nbsp;1980) a
 </figcaption>
 </figure>
 </div>
-<p>This story is perfect for teaching data handling: <strong>one graph, two data sources</strong>. Students must make different decisions in their data extraction and data preparation between the raw data and the final picture. Later research also showed that the U is fragile and depends on the data used <span class="citation" data-cites="gaddis2014economic">(<a href="#ref-gaddis2014economic" role="doc-biblioref">Gaddis and Klasen 2014</a>)</span>. Note that the goal of the course was data handling, not an in-depth discussion of the economics of the project.</p>
+<p>This story is perfect for teaching data handling: <strong>one graph, two data sources</strong>. Students must make different decisions in their data extraction and data preparation between the raw data and the final picture. Later research also showed that the U is fragile and depends on the data used <span class="citation" data-cites="gaddis2014economic">(<a href="#ref-gaddis2014economic" role="doc-biblioref">Gaddis and Klasen 2014</a>)</span>.</p>
+<p>In this project, we revisit Goldin’s 1995 idea using the full data pipeline from data retrieval to data cleaning to visualization. We ask whether <strong>women work less as countries get richer, and more again once they are rich</strong>. Using female labor force participation from the ILO, GDP per capita from the World Bank, 1950 to 2025, we find that the U is there, but its shape depends heavily on <strong>which years and which countries</strong> we use. Note that the goal of the course was data handling, not an in-depth discussion of the economics of the project!</p>
 <p><br></p>
-</section>
 <section id="know-your-data" class="level2">
 <h2 class="anchored" data-anchor-id="know-your-data">“Know your data”</h2>
 <blockquote class="blockquote">
 <p>“To not mislead others and not embarrass yourself, know your data.” (Jeremy G. Weber)</p>
 </blockquote>
+<p>In my course <a href="https://aureliensallin.ch/BEcon_3230_Datahandling_ImportCleaningandVisualization/">“Data Handling”</a> at the University of St.&nbsp;Gallen, students in BA Economics learn their first steps in handling data. These steps are usually not covered in economics programs, where the focus lies mostly on statistics and econometrics. However, applied work starts earlier: finding relevant data, importing it, cleaning it, merging it, and summarizing it. This is represented by the <strong>data pipeline workflow</strong>, which forms the backbone of the course.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="cache/data_science_pipeline.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="The Data Pipeline"></p>
+</figure>
+</div>
 <p>Students first retrieved the data with R packages: <code>Rilostat</code> for the <strong>labor force participation rate of women aged 45 to 54</strong> (the ILO’s age group closest to Goldin’s 45 to 59), and <code>WDI</code> for <strong>GDP per capita in constant 2015 US dollars</strong>. They learned how to use API wrappers and also to <strong>program their own API function</strong>, which calls the ILO’s API with <code>httr2</code>, and to check that it returns exactly what <code>Rilostat</code> returns. This step gives them a deeper understanding of APIs than a simple package call.</p>
-<p>As last year, I asked students to check <strong>definitions, units, quality, the unit of observation and the time structure</strong> before any analysis. Students navigated missing years in the panel, countries with 100% participation rate and breaks in the series due to different measurements (for instance, the Swiss population census was replaced by the Labour Force Survey (SAKE) in 1991).</p>
+<p>I asked students to check <strong>definitions, units, quality, the unit of observation and the time structure</strong> before any analysis. Students navigated missing years in the panel, countries with 100% participation rate and breaks in the series due to different measurements (for instance, the Swiss population census was replaced by the Labour Force Survey (SAKE) in 1991).</p>
 <p>ILO data and World Bank data were then merged into a single analytic dataset. The ILO data cover 225 countries and territories from 1950, the World Bank data 217 countries from 1960. Merged at the country-year level with an inner join, 3’968 observations remain; 3’884 of them also have a value for GDP per capita.</p>
 <p>The choice of join was not obvious, and the groups disagreed. Most chose an inner join, because Goldin’s graph needs both variables and missing observations should be left out. Others chose a <strong>full join</strong>, arguing that the trends of each variable should use all available observations. Both are defensible, as long as students are aware of the trade-off.</p>
 <p><br></p>
@@ -370,13 +356,13 @@ Figure&nbsp;1: Labor force participation of women aged 45 to 59 (c.&nbsp;1980) a
 <p><img src="cache/switzerland.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%" alt="Line chart of female labor force participation of women aged 45 to 54 in Switzerland, Austria, France, Germany and Italy, 1960 to 2025"></p>
 </figure>
 </div>
-<p>Do these countries follow a U over their history? It is impossible to tell with our data, as these countries were already rich when their series start. A rate also says nothing about hours: in Switzerland, many women work part-time. Participation went up, but the actual hours worked are not visible here.</p>
+<p>Do these countries follow a U over their history? It is impossible to tell with our data, as these countries were already rich when their series started. A rate also says nothing about hours: in Switzerland, many women work part-time. Participation went up, but the actual hours worked are not visible here.</p>
 <p><br></p>
 </section>
 <section id="final-reflections" class="level2">
 <h2 class="anchored" data-anchor-id="final-reflections">Final Reflections</h2>
-<p>This kind of project strikes the right balance between analytic rigor and highlighting how creative, open and full of judgment calls the data pipeline is. I guided students through steps, being aware that there is no single solution, but rather a series of choices guided by a particular understanding of the research question at hand.</p>
-<p>As an example: I learned a lot by looking at submissions. In my own solution, I did not implement the extension with the window around 1985. Some students reproduced Goldin’s sample by redrawing the curve without the Middle East and North Africa. The U on the left looked clearer. In general, the variety of submissions itself is testimony to the series of choices one needs to make in empirical work: same data, same question, and yet 53 different graphs.</p>
+<p>This kind of project strikes the right balance between analytic rigor and creativity. It highlights how working through the data pipeline requires discernment, many judgment calls, and lots of curiosity. I guided students through the steps, being aware that there is no single solution, but rather a series of choices guided by a particular understanding of the research question at hand.</p>
+<p>In fact, I learned a lot by looking at submissions. In my own solution, I did not implement an extension with the window around 1985. Some students reproduced Goldin’s sample by redrawing the curve without the Middle East and North Africa. The U on the left looked clearer. In general, the variety of submissions itself is testimony to the series of choices one needs to make in empirical work: same data, same question, and yet 53 different graphs.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="cache/audimax_blur.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="Data Handling Course, St. Gallen, 2026"></p>
@@ -385,8 +371,8 @@ Figure&nbsp;1: Labor force participation of women aged 45 to 59 (c.&nbsp;1980) a
 <p><strong>The 🐘 in the room is, of course, 🤖 AI</strong>. Students were allowed and encouraged to use AI. This is a topic for its own blog post, but here are two or three thoughts on what I noticed.</p>
 <ul>
 <li>The answers were remarkably <strong>similar in their sophistication</strong>. Many groups proposed “country fixed effects” as a next step, and one group even mentioned “dynamic panel models”: methods our first-year students have not seen yet.</li>
-<li><strong>AI was sometimes a confusing overkill for students</strong>: it is great as it makes an end-to-end project feasible in a few weeks, but I also noticed in my interactions with students that it <strong>overcomplicates many tasks and steps</strong>. Some students were overwhelmed with the number of tests and steps AI suggested: as these suggestions were too advanced for the students, they ended up being more confused than helped, and spent time on steps they could not explain themselves.</li>
-<li>AI moves the teaching challenge. Producing a graph and coding API calls is no longer the hard part, but <strong>understanding, explaining and defending choices along the pipeline</strong> is. This is why the exam now asks questions about each group’s own project. Only in the written exam will I see if students really understood what they implemented.</li>
+<li><strong>AI was sometimes a confusing overkill for students</strong>: it is great as it makes an end-to-end project feasible in a few weeks, but I also noticed in my interactions with students that it <strong>overcomplicates many tasks and steps</strong>. Some students were overwhelmed with the number of tests and steps AI suggested: students ended up being more confused than helped, and spent time on steps they could not explain themselves.</li>
+<li>AI moves the teaching challenge. Producing a graph and coding API calls is no longer the hard part, but <strong>understanding, explaining and defending choices along the pipeline</strong> is. This is why the exam now asks questions about each group’s own project. Only in the written exam will I see if students really understood what they accomplished together with AI.</li>
 </ul>
 <p><br></p>
 </section>
@@ -1301,7 +1287,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"selector":".lightbox","closeEffect":"zoom","loop":false,"openEffect":"zoom","descPosition":"bottom"});
+<script>var lightboxQuarto = GLightbox({"loop":false,"descPosition":"bottom","selector":".lightbox","openEffect":"zoom","closeEffect":"zoom"});
 (function() {
   let previousOnload = window.onload;
   window.onload = () => {
