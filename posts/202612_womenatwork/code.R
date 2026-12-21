@@ -312,7 +312,7 @@ time_row <- function(g) {
 p_time <- (time_row(lab_old) + labs(x = NULL)) / time_row(lab_new) +
   plot_layout(axis_titles = "collect") +
   plot_annotation(
-    title = "The U moved up for the countries there since 1970",
+    title = "The curve moved up for the countries there since 1970",
     subtitle = "Women aged 45-54. Dashed: the 1970 curve of the countries in the data since 1970",
     caption = "Year closest to each centre (+-5 years), GDP of the centre year. Quadratic fits. Source: ILO, World Bank.",
     theme = theme_blog

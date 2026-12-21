@@ -326,7 +326,7 @@ Figure&nbsp;1: Labor force participation of women aged 45 to 59 (c.&nbsp;1980) a
 <p><img src="cache/goldin_1985.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="Scatter plot of female labor force participation against log GDP per capita in 1985, with a weak U-shaped quadratic fit"></p>
 </figure>
 </div>
-<p>Our U is much flatter than hers, and the reasons are data choices:</p>
+<p>Our U is much flatter than hers, and the likely reasons are data choices:</p>
 <ul>
 <li>Only <strong>45 countries</strong> have data in 1985. Goldin’s poorest countries were agrarian economies in sub-Saharan Africa with participation around 90%. Among our poorest countries, Burkina Faso is at 80%, but Bangladesh and Pakistan are at around 10%.</li>
 <li>Goldin left out centrally planned economies and most of the Middle East. Our data include Bahrain, Kuwait and Algeria, far below the curve.</li>
@@ -355,10 +355,11 @@ Figure&nbsp;1: Labor force participation of women aged 45 to 59 (c.&nbsp;1980) a
 </figure>
 </div>
 <ul>
-<li>If we look only at the <strong>57 countries in the data since 1970</strong>, we see that these countries <strong>keep their U, and it moves up.</strong> The bottom of their curve rises from 25% around 1970 to 54% around 2020. Something other than GDP moved the curve up, like education, fertility, norms, or better measurement of women’s work. It looks like the U is not a stable function of income alone.</li>
+<li>If we look only at the <strong>57 countries in the data since 1970</strong>, we see that <strong>the curve moves up</strong>. The U is clear until 2010, but hard to see around 2020: few poor countries are left in this group, and participation mostly rises with income. The bottom of the curve rises from 25% around 1970 to 54% around 2020. Something other than GDP moved the curve up, like education, fertility, norms, or better measurement of women’s work. It looks like participation is not a stable function of income alone.</li>
 <li>If we look at these 57 countries and <strong>newcomers that joined later</strong>, the story changes. These were 125 countries around 1990, 166 around 2020 (around 1970, both groups are identical).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> From 1990 to 2020, the median GDP per capita of this larger group barely moves: many newcomers are poor. But the curve flattens mainly because of 28 former socialist countries, with middle incomes and high participation (78% on average around 2020). Those are the countries Goldin left out.</li>
 </ul>
 <p>The U of the larger group changes mostly because <strong>the mix of countries changes</strong>. Economists call this a <strong>composition effect</strong>, and it is why we discussed complete and incomplete panels in the course.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p><strong>Limitations</strong>: we compare countries at different income levels; we do not look at how participation changes within each country as it gets richer. We also impose a quadratic function, which can draw a U even when the data only show a weak one. Testing both would be the next step in an econometrics course.</p>
 <p><br></p>
 </section>
 <section id="switzerland-labor-force-participation-as-high-as-most-of-its-neighbor-countries" class="level2">
@@ -708,7 +709,7 @@ Figure&nbsp;1: Labor force participation of women aged 45 to 59 (c.&nbsp;1980) a
 <span id="cb1-312"><a href="#cb1-312" aria-hidden="true" tabindex="-1"></a>p_time <span class="ot">&lt;-</span> (<span class="fu">time_row</span>(lab_old) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">x =</span> <span class="cn">NULL</span>)) <span class="sc">/</span> <span class="fu">time_row</span>(lab_new) <span class="sc">+</span></span>
 <span id="cb1-313"><a href="#cb1-313" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot_layout</span>(<span class="at">axis_titles =</span> <span class="st">"collect"</span>) <span class="sc">+</span></span>
 <span id="cb1-314"><a href="#cb1-314" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(</span>
-<span id="cb1-315"><a href="#cb1-315" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"The U moved up for the countries there since 1970"</span>,</span>
+<span id="cb1-315"><a href="#cb1-315" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"The curve moved up for the countries there since 1970"</span>,</span>
 <span id="cb1-316"><a href="#cb1-316" aria-hidden="true" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">"Women aged 45-54. Dashed: the 1970 curve of the countries in the data since 1970"</span>,</span>
 <span id="cb1-317"><a href="#cb1-317" aria-hidden="true" tabindex="-1"></a>    <span class="at">caption =</span> <span class="st">"Year closest to each centre (+-5 years), GDP of the centre year. Quadratic fits. Source: ILO, World Bank."</span>,</span>
 <span id="cb1-318"><a href="#cb1-318" aria-hidden="true" tabindex="-1"></a>    <span class="at">theme =</span> theme_blog</span>
@@ -1300,7 +1301,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"descPosition":"bottom","openEffect":"zoom","selector":".lightbox","loop":false,"closeEffect":"zoom"});
+<script>var lightboxQuarto = GLightbox({"selector":".lightbox","closeEffect":"zoom","loop":false,"openEffect":"zoom","descPosition":"bottom"});
 (function() {
   let previousOnload = window.onload;
   window.onload = () => {

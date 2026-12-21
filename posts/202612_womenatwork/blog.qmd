@@ -92,7 +92,7 @@ Goldin's graph combines participation around 1980 with GDP per capita in 1985. O
 
 ![](cache/goldin_1985.png){fig-align="center" fig-alt="Scatter plot of female labor force participation against log GDP per capita in 1985, with a weak U-shaped quadratic fit" width="70%"}
 
-Our U is much flatter than hers, and the reasons are data choices:
+Our U is much flatter than hers, and the likely reasons are data choices:
 
   - Only **45 countries** have data in 1985. Goldin's poorest countries were agrarian economies in sub-Saharan Africa with participation around 90%. Among our poorest countries, Burkina Faso is at 80%, but Bangladesh and Pakistan are at around 10%.
   - Goldin left out centrally planned economies and most of the Middle East. Our data include Bahrain, Kuwait and Algeria, far below the curve.
@@ -116,11 +116,14 @@ As countries become richer, does the U persist over time? The answer depends on 
 
 ![](cache/goldin_over_time.png){fig-align="center" fig-alt="Small multiples: top row, the 57 countries in the data since 1970; bottom row, the same countries plus those that joined later; the 1970 curve of the 57 countries is repeated as a dashed line in every panel" width="100%"}
 
-- If we look only at the **57 countries in the data since 1970**, we see that these countries **keep their U, and it moves up.** The bottom of their curve rises from 25% around 1970 to 54% around 2020. Something other than GDP moved the curve up, like education, fertility, norms, or better measurement of women's work. It looks like the U is not a stable function of income alone.
+- If we look only at the **57 countries in the data since 1970**, we see that **the curve moves up**. The U is clear until 2010, but hard to see around 2020: few poor countries are left in this group, and participation mostly rises with income. The bottom of the curve rises from 25% around 1970 to 54% around 2020. Something other than GDP moved the curve up, like education, fertility, norms, or better measurement of women's work. It looks like participation is not a stable function of income alone.
 - If we look at these 57 countries and **newcomers that joined later**, the story changes. These were 125 countries around 1990, 166 around 2020 (around 1970, both groups are identical).^[Another 16 countries are observed around 1970 but missing later; we leave them out of both groups. As in our 1985 extension, we take for each country the year closest to 1970, 1990, 2010 and 2020 (within five years on either side), and GDP per capita of that central year.] From 1990 to 2020, the median GDP per capita of this larger group barely moves: many newcomers are poor. But the curve flattens mainly because of 28 former socialist countries, with middle incomes and high participation (78% on average around 2020). Those are the countries Goldin left out.
 
 
 The U of the larger group changes mostly because **the mix of countries changes**. Economists call this a **composition effect**, and it is why we discussed complete and incomplete panels in the course.^[The focus of the course was the data pipeline, so students were not asked to compare fits and run regressions to test the hypothesis of the curve formally. These would be next steps in an introductory econometrics course.]
+
+
+**Limitations**: we compare countries at different income levels; we do not look at how participation changes within each country as it gets richer. We also impose a quadratic function, which can draw a U even when the data only show a weak one. Testing both would be the next step in an econometrics course.
 
 <br>
 
