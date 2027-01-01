@@ -6,6 +6,33 @@ hide-description: true
 
 ## Latest News
 
+### 🎓 **"Data Handling" course 2026 is over!** (December 2026)
+
+My Data Handling course at the University of St. Gallen is over for this semester. **265 students** learned to take data from import to cleaning to visualization with `R`.
+
+For their group project, they tested one of the most famous graphs in labor economics: Claudia Goldin's U-shaped curve of women's work. The 53 groups chose their own years and countries, and came up with 53 different graphs.
+
+👉 Read the blog post: [Do women work less as countries get richer?](/posts/202612_womenatwork/blog.html) | [Course website](https://aureliensallin.ch/BEcon_3230_Datahandling_ImportCleaningandVisualization/)
+
+::: {.columns}
+::: {.column width="60%"}
+![](/posts/202612_womenatwork/cache/audimax_blur.jpg){fig-alt="Data Handling course, University of St. Gallen, 2026" width="100%"}
+:::
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="37%"}
+[![](/posts/202612_womenatwork/cache/goldin_mosaic.png){fig-alt="Mosaic of the 53 graphs submitted by the student groups" width="100%"}](/posts/202612_womenatwork/cache/goldin_mosaic.png)
+:::
+:::
+
+\
+
+---
+
+\
+
 ### 👥 **Transforming Data into Insight** with the Tableau User Group hosted by Quantum Analytics (October 2026)
 
 My HSG students Yann Rochaix and Jonas Weber presented on data visualization with `R`. They asked whether higher healthcare spending leads to better health outcomes and built the answer in #R layer by layer (data, aesthetics, geometries, facets, statistics, coordinates, theme). Their goal was to tell a compelling story that engages specialists and decision makers.
