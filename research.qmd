@@ -78,7 +78,7 @@ Together with my colleague Christian Frei, I taught the introductory module of t
 
 ### 2025
 
-- 📰 **October:** Our vitamin D study was published in *BMC Health Services Research* and featured in the [Sonntagszeitung](media/sonntagszeitung.jpg) and the [Tages-Anzeiger](https://www.tagesanzeiger.ch/vitamin-d-tests-bag-spart-60-millionen-bei-gesundheitskosten-701517681555). [Blog post](/posts/202510_vitd/blog.qmd)
+- 📰 **October:** Our vitamin D study was published in *BMC Health Services Research* and featured in the [SonntagsZeitung (PDF)](media/2025_10_26_sonntagszeitung.pdf) and the [Tages-Anzeiger](https://www.tagesanzeiger.ch/vitamin-d-tests-bag-spart-60-millionen-bei-gesundheitskosten-701517681555). [Blog post](/posts/202510_vitd/blog.qmd)
 
 \
 
