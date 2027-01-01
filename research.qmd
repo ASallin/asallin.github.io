@@ -69,31 +69,16 @@ Together with my colleague Christian Frei, I taught the introductory module of t
 
 \
 
-### 🎓 **Brand new course "Introduction to Programming for Economists" is over!** (June 2026)
+## Earlier
 
-Our brand new course "Introduction to Programming for Economists" at the University of St. Gallen just completed its first run!
+### 2026
 
-![](media/banner_course.png){style="width: 50%; height: auto; display: block; margin: 0 auto;"}
+- 🎓 **June:** First run of our new course "Introduction to Programming for Economists" at the University of St. Gallen, built from scratch with Franziska Bender for ~230 students. [Course website](https://aureliensallin.ch/BEcon_4222_Introduction_Programming/)
+- 🎤 **March:** Keynote at the [Symposium of Causal Inference in the Health Sciences](https://projects.unifr.ch/pophealthlab/?page_id=1561) in Fribourg, on interrupted time series with Swiss claims data. [Slides](https://aureliensallin.ch/presentations/18032026_CausalSymposiumFribourg/presentation_fribourg.html){target="_blank"} | [Blog post](/posts/202603_fribourg/blog.qmd)
 
-Some months ago, my colleague Franziska Bender and I were asked to build, from scratch, a full programming course for our ~230 Undergrad Econ students at University of St.Gallen. The goal: give them the basic toolkit they'll need for research and work as economists. The course focuses on collaboration, code reusability, and reproducibility. In the era of AI and vibe coding, we decided to focus less on coding in the narrow sense, and that choice feels right in hindsight.
+### 2025
 
-It was a lot of work: new content every week, new exercises, figuring out what worked as we went. But looking back, our students went from using a terminal for the first time in January to now collaborating with git on Python classes that connect to SQL databases.
-
-👉 Check out the course website for more details: [Introduction to Programming for Economists](https://aureliensallin.ch/BEcon_4222_Introduction_Programming/)
-
-\
-
----
-
-\
-
-### 🎤 **Keynote at the Causal Inference Symposium** (18 March 2026)
-
-[2026 Symposium of Causal Inference in the Health Sciences](https://projects.unifr.ch/pophealthlab/?page_id=1561) organized by #PopHealthLab in Fribourg. Topic: *Measuring the Effects of Population-level Interventions Using Healthcare Claims Data* — interrupted time series, Swiss claims data, and the `itscausal` package.
-
-[Slides](/presentations/fribourg2026.html){target="_blank"} | [Blog post](/posts/202603_fribourg/blog.html)
-
-![](media/fribourg_march_2026.JPG){style="width: 50%; height: auto; display: block; margin: 0 auto;"}
+- 📰 **October:** Our vitamin D study was published in *BMC Health Services Research* and featured in the [Sonntagszeitung](media/sonntagszeitung.jpg) and the [Tages-Anzeiger](https://www.tagesanzeiger.ch/vitamin-d-tests-bag-spart-60-millionen-bei-gesundheitskosten-701517681555). [Blog post](/posts/202510_vitd/blog.qmd)
 
 \
 
@@ -101,33 +86,14 @@ It was a lot of work: new content every week, new exercises, figuring out what w
 
 \
 
-### 📰 **New Publication** (October 2025)
+## Selected publications
 
-**"The impact of Choosing WiselyTM recommendations and insurance coverage restrictions on the provision of low-value care: an interrupted time series analysis of vitamin D tests"** published in *BMC Health Services Research*
+**The impact of Choosing Wisely recommendations and insurance coverage restrictions on the provision of low-value care: an interrupted time series analysis of vitamin D tests.** *BMC Health Services Research*, 2025. [Study](https://bmchealthservres.biomedcentral.com/articles/10.1186/s12913-025-13524-9) | [Blog post](/posts/202510_vitd/blog.qmd)
 
-[Read Study](https://bmchealthservres.biomedcentral.com/articles/10.1186/s12913-025-13524-9) | [Check my summary blog post (with cool graphs!)](/posts/2025-06-07-blog1/scroll.html)
+Clinical recommendations alone did little to reduce unnecessary vitamin D tests. Restricting insurance coverage did, and saved 15.65 million CHF in 2022.
 
-\
+**High-Ability Influencers? The Heterogeneous Effects of Gifted Classmates.** With Simone Balestra and Stefan C. Wolter. *Journal of Human Resources*, 58(2), 633–665, 2023. [Study](https://doi.org/10.3368/jhr.58.4.0920-11170R1)
 
-#### 📊 **Key findings:**
-Clinical recommendations alone are insufficient to reduce low-value care in the case of Vit D tests. Insurance coverage restrictions proved more effective than guidelines, reducing unnecessary vitamin D testing by 62% and saving 15.65 million CHF annually. However, coverage restrictions increase administrative burden and risk underuse.
+Having gifted classmates improves achievement in math and language, and makes students more likely to choose an academic track and a STEM occupation.
 
-\
-
-#### 📺 **Media Coverage**
-
-Our research on reducing unnecessary vitamin D testing has been featured in the ["Sonntagszeitung"](media/sonntagszeitung.jpg) (pdf version) and the ["Tages Anzeiger"](https://www.tagesanzeiger.ch/vitamin-d-tests-bag-spart-60-millionen-bei-gesundheitskosten-701517681555) ([pdf version](media/2025_10_27_Überversorgung.pdf))
-
-\
-
-![](media/bmc2025.png){style="width: 50%; height: auto; display: block; margin: 0 auto;"}
-
-
-
----
-
-## Complete Academic Record
-
-For a comprehensive list of publications and citations, visit my [Google Scholar profile](https://scholar.google.com/citations?user=buQosFUAAAAJ&hl=en).
-
-
+For the full list, see my [Google Scholar profile](https://scholar.google.com/citations?user=buQosFUAAAAJ&hl=en).
